@@ -18,3 +18,5 @@ Palpatine: I want you to know that it is absolutely possible,
 
 Cartoon Gangster: but it works MUCH faster if you sign up with a qualified coach, yeah?
 
+My normal voice: Hello! My name is Beth and I teach trans voice. Hit up VoiceWithBeth.com to read more about me and my program.
+
