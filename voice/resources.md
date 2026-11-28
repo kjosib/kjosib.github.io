@@ -37,6 +37,7 @@ There are also random word, sentence, and quote generator web sites for varying 
 * https://youtu.be/FCaTFLdtsco - Gay Voice
 * [Language Jones on Peppa Pig](https://youtu.be/su2IeakC7tc): The sociolinguistics video every coach (and learner!) should watch.
 * [Joyce DiDonato teaches a student to trill.](https://www.youtube.com/watch?v=5jsUCr3CKTQ)
+* [Dr. Geoff Lindsey on Vocal Fry](https://www.youtube.com/watch?v=Q0yL2GezneU)
 
 
 ## Technique Vids
@@ -108,6 +109,10 @@ There are also random word, sentence, and quote generator web sites for varying 
 * [Captain Janeway's Bully Speech](https://www.youtube.com/watch?v=Yx5mAd8wiNU)
 * [Classic Clips: Sigourney Weaver (1984)](https://www.youtube.com/watch?v=UvjABlIwQlE)
 * [QE2 on the occasion of her 90th](https://youtu.be/9-FKDWgdnPw?t=206)
+
+# Singing Resources
+
+* [Vocal Cord Closure Strength Training](https://www.youtube.com/watch?v=Jk-ItSzlRjI)
 
 ## Useful Tools
 
