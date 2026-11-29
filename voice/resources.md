@@ -45,7 +45,7 @@ There are also random word, sentence, and quote generator web sites for varying 
 * [Messa Di Voce](https://youtu.be/3wYQOF2ltig)
 * Laryngeal Massage: https://youtu.be/QUDNXLSrOXk or https://youtu.be/HbQOCB9bO6g
 * [How to Lie effectively about voice training](https://www.youtube.com/shorts/jHRQspYnyc4)
-* [Vocal cord closure exercises](https://www.youtube.com/watch?v=Jk-ItSzlRjI)
+* [Vocal Cord Closure Strength Training](https://www.youtube.com/watch?v=Jk-ItSzlRjI)
 
 
 ## Interesting Voice Clips
