@@ -46,7 +46,7 @@ There are also random word, sentence, and quote generator web sites for varying 
 * Laryngeal Massage: https://youtu.be/QUDNXLSrOXk or https://youtu.be/HbQOCB9bO6g
 * [How to Lie effectively about voice training](https://www.youtube.com/shorts/jHRQspYnyc4)
 * [Vocal Cord Closure Strength Training](https://www.youtube.com/watch?v=Jk-ItSzlRjI)
-
+* [The Pitch Video](https://youtu.be/JondklEHbf8)
 
 ## Interesting Voice Clips
 
