@@ -103,6 +103,7 @@ There are also random word, sentence, and quote generator web sites for varying 
 * [What Makes A Voice Sound Subordinate: Voice Actor Explains With The Devil Wears Prada](https://www.youtube.com/watch?v=grjHWx5Z5BM)
 * [Female Rage](https://www.youtube.com/watch?v=uHAcEf-TFAU) - a compilation of vignettes with angry women expressing themselves.
 * [More Rage - Hidden Figures](https://www.youtube.com/watch?v=xlYkpBj59u0) - Acting teacher reacts to the colored-bathroom conflict.
+* [Badur's Gate 3 - Narrator outtakes #1](https://youtu.be/0YG0Fd63_70?t=3s)
 
 ## Female Authority Figures
 

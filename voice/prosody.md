@@ -47,3 +47,9 @@ Because prosody is regional, it's something you're going to have to pick up dire
 -- For consonants, timing vs. tension - (Need to elaborate)
 
 I cannot tell you how to dial these in for your region; just that they are some things you can listen for to enhappify your speech.
+
+=====
+
+Brain-worms.
+
+At this point, your mission (should you choose to accept it) is to infiltrate mixed-gender groups of people who gather for reasons unrelated to gender or politics, and to get involved in conversations about interesting topics. (An excellent way to join a conversation is to ask an open-ended question.) You'll be listening for variations in prosody between your current way of speaking and how the other women speak. Remember: The more you respect these people *and want to be respected by them,* the more your speaking micro-behaviors will naturally adjust to match theirs.
