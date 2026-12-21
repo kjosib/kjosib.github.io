@@ -61,6 +61,21 @@ There are also random word, sentence, and quote generator web sites for varying 
 * [Smoking Kills Voices.](https://www.youtube.com/watch?v=7U6tTJ29Abg) - George Burns at Johnny Carson.
 * [Comparing The Voices - Darth Sidious / Emperor Palpatine](https://www.youtube.com/watch?v=VNXHwDX0OFU)
 
+## Richness vs. Leanness
+
+Rich sound seems to come from:
+* Slightly dropped larynx
+* Slightly less weight
+* Mid-back of tongue held closer to floor of mouth
+* Sides of tongue extend more laterally, maybe up the sides of the mouth (but don't bite your tongue!)
+* Articulation includes more of the sides of the tongue, rather than just the tip
+
+Lean sound comes from the reverse of these.
+
+* [Rich masc](https://youtube.com/shorts/HOLAoBdsalA?si=k1XGPbhuMB_KCk0f) - Seanie Dew
+* [Lean masc](https://youtube.com/shorts/DB4BJnZvQXU?si=OzT_JGwy8z9uYAOh) - iwantcheckmate
+* [Rich fem](https://youtube.com/shorts/GbjiG7BnNV4?si=-tg4HZOn69JeGl02) - Laufey
+* [Lean fem](https://youtube.com/shorts/T1hEgUY82uE?si=zcvfDnxzNtz9EGUB) - Squidinkidink
 
 ## Silly stuff:**
 
