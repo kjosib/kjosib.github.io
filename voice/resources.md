@@ -75,7 +75,9 @@ Lean sound comes from the reverse of these.
 * [Rich masc](https://youtube.com/shorts/HOLAoBdsalA?si=k1XGPbhuMB_KCk0f) - Seanie Dew
 * [Lean masc](https://youtube.com/shorts/DB4BJnZvQXU?si=OzT_JGwy8z9uYAOh) - iwantcheckmate
 * [Rich fem](https://youtube.com/shorts/GbjiG7BnNV4?si=-tg4HZOn69JeGl02) - Laufey
+* [Lean fem](https://www.youtube.com/watch?v=HCUvOb664aU) - 
 * [Lean fem](https://youtube.com/shorts/T1hEgUY82uE?si=zcvfDnxzNtz9EGUB) - Squidinkidink
+* [Elizabeth Holmes - Theranos ad](https://www.youtube.com/watch?v=e9eBFKXkKk4)
 
 ## Silly stuff:**
 
