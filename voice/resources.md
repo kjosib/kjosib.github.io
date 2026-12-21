@@ -78,6 +78,7 @@ Lean sound comes from the reverse of these.
 * [Lean fem](https://www.youtube.com/watch?v=HCUvOb664aU) - 
 * [Lean fem](https://youtube.com/shorts/T1hEgUY82uE?si=zcvfDnxzNtz9EGUB) - Squidinkidink
 * [Elizabeth Holmes - Theranos ad](https://www.youtube.com/watch?v=e9eBFKXkKk4)
+* [Dr. Dan's Voice Essentials](https://youtu.be/dXVuXZhHGH8?si=F0_hnie5uDvlBjpN) - high pitch, high larynx, high weight, rich posture - ambiguous
 
 ## Silly stuff:**
 
